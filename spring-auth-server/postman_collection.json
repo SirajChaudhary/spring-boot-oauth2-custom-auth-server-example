@@ -1,0 +1,145 @@
+{
+	"info": {
+		"_postman_id": "5dda8ced-2d7c-4d6d-8fd7-dc07ebeafeb4",
+		"name": "auth-server",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "http://localhost:9000/oauth2/token",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "password",
+							"value": "postman-secret",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "postman-client",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "grant_type",
+							"value": "client_credentials",
+							"type": "default"
+						},
+						{
+							"key": "scope",
+							"value": "read",
+							"type": "default"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://localhost:9000/oauth2/token",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "9000",
+					"path": [
+						"oauth2",
+						"token"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "http://localhost:9000/oauth2/token",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "urlencoded",
+							"urlencoded": [
+								{
+									"key": "grant_type",
+									"value": "client_credentials",
+									"type": "default"
+								},
+								{
+									"key": "scope",
+									"value": "read",
+									"type": "default"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:9000/oauth2/token",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "9000",
+							"path": [
+								"oauth2",
+								"token"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "X-Content-Type-Options",
+							"value": "nosniff"
+						},
+						{
+							"key": "X-XSS-Protection",
+							"value": "0"
+						},
+						{
+							"key": "Cache-Control",
+							"value": "no-cache, no-store, max-age=0, must-revalidate"
+						},
+						{
+							"key": "Pragma",
+							"value": "no-cache"
+						},
+						{
+							"key": "Expires",
+							"value": "0"
+						},
+						{
+							"key": "X-Frame-Options",
+							"value": "DENY"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json;charset=UTF-8"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						},
+						{
+							"key": "Date",
+							"value": "Sun, 05 Oct 2025 19:22:07 GMT"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=60"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"access_token\": \"eyJraWQiOiJlMzg0NzI1Yy05ZjkyLTQwOWMtODQ0Yy0yOTM1NDFkYTBlNjkiLCJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJwb3N0bWFuLWNsaWVudCIsImF1ZCI6InBvc3RtYW4tY2xpZW50IiwibmJmIjoxNzU5NjkyMTI3LCJzY29wZSI6WyJyZWFkIl0sImlzcyI6Imh0dHA6Ly9sb2NhbGhvc3Q6OTAwMCIsImV4cCI6MTc1OTY5MjQyNywiaWF0IjoxNzU5NjkyMTI3LCJqdGkiOiI3OWZjN2M1Yi1lZGFiLTRmNzMtOTJmOC0zYTVhNjU5OGVlMGUifQ.BuAZo0iMQZYYa1Jmzme1uUNPJehzEaXpa7ZENVkPpf_Kew-ur2xHPqYKSLi-jKuNEVZzLjUbfmci1DzrLjnYaWH1ZHqJSA0q0DZQRYZewGXyUPQ_6pznZ7NB5HgHUlrratQjgM2b_gZ_HKDG5fPFTOVJvJHCsk86qC9w73FAzVBTH2AZ9uBIP5JpNcl-OACwz93MrnQxp3cobL4HOhvyY0KW2mqjhsqqocyXs7BdZ_foV-HPaoR_frtWp3UHDJV7onvcXuvUGb4y33iXPucBoTxqDh6Mf3PEddHs6EBq27lU_UxcfTkB6c52G2XLh0ghjdiEBtouK-z0QS9tGSw9Dw\",\n    \"scope\": \"read\",\n    \"token_type\": \"Bearer\",\n    \"expires_in\": 299\n}"
+				}
+			]
+		}
+	]
+}

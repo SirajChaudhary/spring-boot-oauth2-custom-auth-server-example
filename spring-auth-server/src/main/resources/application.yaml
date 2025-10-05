@@ -1,0 +1,35 @@
+server:
+  port: 9000  # Spring auth server will run on port 9000
+
+logging:
+  level:
+    org.springframework.security: info  # Set Spring Security logs to info level
+
+spring:
+  application:
+    name: spring-auth-server  # Name of the Spring Boot application
+
+  security:
+    oauth2:
+      authorizationserver:
+        client:
+          postman-client:
+            registration:
+              client-id: postman-client  # Unique ID for the Postman client
+              client-secret: "{noop}postman-secret"  # Plaintext secret for dev/testing
+              client-authentication-methods:
+                - client_secret_basic  # Auth method using client ID and secret
+              authorization-grant-types:
+                - client_credentials  # Only client_credentials grant type allowed
+              scopes:
+                - read  # Grant read access
+                - write # Grant write access
+            require-authorization-consent: false  # Disable consent screen for Postman
+            require-proof-key: false  # PKCE not needed for client_credentials
+
+# Optional reference properties
+app:
+  auth-server:
+    token-endpoint: http://localhost:9000/oauth2/token  # URL to get OAuth2 token
+  api:
+    base-url: http://localhost:8080/api  # Base URL of protected API

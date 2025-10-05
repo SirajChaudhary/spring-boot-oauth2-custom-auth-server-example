@@ -1,0 +1,499 @@
+{
+	"info": {
+		"_postman_id": "f03eb426-9ab6-4b80-a28b-2df31f4a3687",
+		"name": "resource-server",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "http://localhost:8080/api/v1/employees",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJraWQiOiI4MzVlZTM5Zi00NTYyLTQ2MGYtYjc5MC02YTRkMmJlNTgzZjYiLCJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJwb3N0bWFuLWNsaWVudCIsImF1ZCI6InBvc3RtYW4tY2xpZW50IiwibmJmIjoxNzU5Njk0NDU5LCJzY29wZSI6WyJyZWFkIl0sImlzcyI6Imh0dHA6Ly9sb2NhbGhvc3Q6OTAwMCIsImV4cCI6MTc1OTY5NDc1OSwiaWF0IjoxNzU5Njk0NDU5LCJqdGkiOiJjOGUwNmZjNi1jMGYyLTQ4NGQtOGVjYi1iYWM5NWM3NTZjN2QifQ.Q1aVWD4jISGybBSS6kpyycmWhhYlxrjhyhjE8c7bV9k3--4jIFlsNYVgH31xWPAcj3IBVD6M7Y4omDFapwvuk-QvIzNsLG10uimq1BzBmmGma95SqIvFTqkSgVl4nqQipb0bUbmaNiAW6bnLxXiQseQHvZ2p7l2dpkjlWmv0OOUbDIqBlsNYKarcZYSN2KTWG9i_H9mww_6Mp6SbtILGXe-qvBSkBrg5zXTqJ0xnmgvu9NoLovTluu3S_rI905oERK1KzifJ42VB4A_OTpQq_BzvL8yINOK50CoxZoJDCS9GKgeSY7HIs2yVa7MAV2duX42BRCU_7OPPym3t0-WuDg",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/api/v1/employees",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"v1",
+						"employees"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "http://localhost:8080/api/v1/employees",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/v1/employees",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"v1",
+								"employees"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "Vary",
+							"value": "Origin"
+						},
+						{
+							"key": "Vary",
+							"value": "Access-Control-Request-Method"
+						},
+						{
+							"key": "Vary",
+							"value": "Access-Control-Request-Headers"
+						},
+						{
+							"key": "X-Content-Type-Options",
+							"value": "nosniff"
+						},
+						{
+							"key": "X-XSS-Protection",
+							"value": "0"
+						},
+						{
+							"key": "Cache-Control",
+							"value": "no-cache, no-store, max-age=0, must-revalidate"
+						},
+						{
+							"key": "Pragma",
+							"value": "no-cache"
+						},
+						{
+							"key": "Expires",
+							"value": "0"
+						},
+						{
+							"key": "X-Frame-Options",
+							"value": "DENY"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						},
+						{
+							"key": "Date",
+							"value": "Sun, 05 Oct 2025 20:03:35 GMT"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=60"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						}
+					],
+					"cookie": [],
+					"body": "[\n    {\n        \"id\": 1,\n        \"name\": \"Rohit Sharma\",\n        \"department\": null,\n        \"salary\": 8000000\n    }\n]"
+				}
+			]
+		},
+		{
+			"name": "http://localhost:8080/api/v1/employees",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJraWQiOiI4MzVlZTM5Zi00NTYyLTQ2MGYtYjc5MC02YTRkMmJlNTgzZjYiLCJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJwb3N0bWFuLWNsaWVudCIsImF1ZCI6InBvc3RtYW4tY2xpZW50IiwibmJmIjoxNzU5Njk0NDU5LCJzY29wZSI6WyJyZWFkIl0sImlzcyI6Imh0dHA6Ly9sb2NhbGhvc3Q6OTAwMCIsImV4cCI6MTc1OTY5NDc1OSwiaWF0IjoxNzU5Njk0NDU5LCJqdGkiOiJjOGUwNmZjNi1jMGYyLTQ4NGQtOGVjYi1iYWM5NWM3NTZjN2QifQ.Q1aVWD4jISGybBSS6kpyycmWhhYlxrjhyhjE8c7bV9k3--4jIFlsNYVgH31xWPAcj3IBVD6M7Y4omDFapwvuk-QvIzNsLG10uimq1BzBmmGma95SqIvFTqkSgVl4nqQipb0bUbmaNiAW6bnLxXiQseQHvZ2p7l2dpkjlWmv0OOUbDIqBlsNYKarcZYSN2KTWG9i_H9mww_6Mp6SbtILGXe-qvBSkBrg5zXTqJ0xnmgvu9NoLovTluu3S_rI905oERK1KzifJ42VB4A_OTpQq_BzvL8yINOK50CoxZoJDCS9GKgeSY7HIs2yVa7MAV2duX42BRCU_7OPPym3t0-WuDg",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"name\": \"Rohit Sharma\",\n    \"designation\": \"Sr. Software Engieer\",\n    \"salary\": 8000000\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/api/v1/employees",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"v1",
+						"employees"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "http://localhost:8080/api/v1/employees",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Rohit Sharma\",\n    \"designation\": \"Sr. Software Engieer\",\n    \"salary\": 8000000\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/v1/employees",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"v1",
+								"employees"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "Vary",
+							"value": "Origin"
+						},
+						{
+							"key": "Vary",
+							"value": "Access-Control-Request-Method"
+						},
+						{
+							"key": "Vary",
+							"value": "Access-Control-Request-Headers"
+						},
+						{
+							"key": "X-Content-Type-Options",
+							"value": "nosniff"
+						},
+						{
+							"key": "X-XSS-Protection",
+							"value": "0"
+						},
+						{
+							"key": "Cache-Control",
+							"value": "no-cache, no-store, max-age=0, must-revalidate"
+						},
+						{
+							"key": "Pragma",
+							"value": "no-cache"
+						},
+						{
+							"key": "Expires",
+							"value": "0"
+						},
+						{
+							"key": "X-Frame-Options",
+							"value": "DENY"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						},
+						{
+							"key": "Date",
+							"value": "Sun, 05 Oct 2025 20:03:17 GMT"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=60"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"id\": 1,\n    \"name\": \"Rohit Sharma\",\n    \"department\": null,\n    \"salary\": 8000000\n}"
+				}
+			]
+		},
+		{
+			"name": "http://localhost:8080/api/v1/employees/1",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"name\": \"Abhishek Sharma\",\n    \"department\": null,\n    \"salary\": 8000000.0\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/api/v1/employees/1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"v1",
+						"employees",
+						"1"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "http://localhost:8080/api/v1/employees/1",
+					"originalRequest": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Abhishek Sharma\",\n    \"department\": null,\n    \"salary\": 8000000.0\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/v1/employees/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"v1",
+								"employees",
+								"1"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "Vary",
+							"value": "Origin"
+						},
+						{
+							"key": "Vary",
+							"value": "Access-Control-Request-Method"
+						},
+						{
+							"key": "Vary",
+							"value": "Access-Control-Request-Headers"
+						},
+						{
+							"key": "X-Content-Type-Options",
+							"value": "nosniff"
+						},
+						{
+							"key": "X-XSS-Protection",
+							"value": "0"
+						},
+						{
+							"key": "Cache-Control",
+							"value": "no-cache, no-store, max-age=0, must-revalidate"
+						},
+						{
+							"key": "Pragma",
+							"value": "no-cache"
+						},
+						{
+							"key": "Expires",
+							"value": "0"
+						},
+						{
+							"key": "X-Frame-Options",
+							"value": "DENY"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						},
+						{
+							"key": "Date",
+							"value": "Sun, 05 Oct 2025 20:05:26 GMT"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=60"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"id\": 1,\n    \"name\": \"Abhishek Sharma\",\n    \"department\": null,\n    \"salary\": 8000000\n}"
+				}
+			]
+		},
+		{
+			"name": "http://localhost:8080/api/v1/employees/3",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJraWQiOiI4MzVlZTM5Zi00NTYyLTQ2MGYtYjc5MC02YTRkMmJlNTgzZjYiLCJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJwb3N0bWFuLWNsaWVudCIsImF1ZCI6InBvc3RtYW4tY2xpZW50IiwibmJmIjoxNzU5Njk0ODQyLCJzY29wZSI6WyJyZWFkIl0sImlzcyI6Imh0dHA6Ly9sb2NhbGhvc3Q6OTAwMCIsImV4cCI6MTc1OTY5NTE0MiwiaWF0IjoxNzU5Njk0ODQyLCJqdGkiOiJmZjIwNjE2ZS01MjQ5LTQ4MzItYjc4NS0zNDhiODRkMjlmYjMifQ.CofKrQe5msfBqu4g-PtOJVcNI4MyHCGYMFOZ36_Labd4dExElkXjL7TFJB5hiEmPwuOti01042IXQYY9Huddwv50xpv43_QLh3Bcwl27s-Hw2Z_MV_2csqopfrNXFPhMtBZJ7IN9a2Xa6OOcCvFT-4fOXGjU0cM8rZqKRVcR1-A70Y6oX9_PTjP2QvjbhWTSs-hrIwvNpIY3L15-5htAMrmGzUMnGFo4YbdJ0FkCUf88T_2T0c_4fKXf0AY9XGxrPqAgzbKd2e6lBenCQkIitQvJtv1H9JdI0L102tbnEGnuca7h70hi_RZ4zEhgkhNuZkpVit44QgXgbeAVm4osBA",
+							"type": "string"
+						}
+					]
+				},
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/api/v1/employees/3",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"v1",
+						"employees",
+						"3"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "http://localhost:8080/api/v1/employees/3",
+					"originalRequest": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/v1/employees/3",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"v1",
+								"employees",
+								"3"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "Vary",
+							"value": "Origin"
+						},
+						{
+							"key": "Vary",
+							"value": "Access-Control-Request-Method"
+						},
+						{
+							"key": "Vary",
+							"value": "Access-Control-Request-Headers"
+						},
+						{
+							"key": "X-Content-Type-Options",
+							"value": "nosniff"
+						},
+						{
+							"key": "X-XSS-Protection",
+							"value": "0"
+						},
+						{
+							"key": "Cache-Control",
+							"value": "no-cache, no-store, max-age=0, must-revalidate"
+						},
+						{
+							"key": "Pragma",
+							"value": "no-cache"
+						},
+						{
+							"key": "Expires",
+							"value": "0"
+						},
+						{
+							"key": "X-Frame-Options",
+							"value": "DENY"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						},
+						{
+							"key": "Date",
+							"value": "Sun, 05 Oct 2025 20:08:45 GMT"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=60"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"Deleted employee 3\"\n}"
+				}
+			]
+		}
+	]
+}
